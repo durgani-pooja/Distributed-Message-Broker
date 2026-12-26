@@ -228,7 +228,4 @@ This project explores practical backend engineering concepts, including:
 **Pooja Durgani**
 
 GitHub: [@durgani-pooja](https://github.com/durgani-pooja)
-
----
-
-*Developed as a hands-on backend engineering project to explore messaging systems, concurrency, and reliable message processing.*
+working image<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/928ccf8e-a7e8-4eec-b7e2-de8a895a06de" />
