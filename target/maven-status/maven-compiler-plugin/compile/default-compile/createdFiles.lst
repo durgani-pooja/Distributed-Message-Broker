@@ -1,0 +1,7 @@
+com\broker\Message.class
+com\broker\MessageRepository.class
+com\broker\Main.class
+com\broker\Producer.class
+com\broker\DatabaseConnection.class
+com\broker\MessageQueue.class
+com\broker\Consumer.class
